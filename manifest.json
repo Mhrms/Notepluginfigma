@@ -1,0 +1,9 @@
+{
+  "name": "Notes RTL",
+  "id": "notes-rtl-widget-mhrms",
+  "api": "1.0.0",
+  "widgetApi": "1.0.0",
+  "main": "widget-src/code.js",
+  "editorType": ["figma", "figjam"],
+  "networkAccess": { "allowedDomains": ["none"] }
+}

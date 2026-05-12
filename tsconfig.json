@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": ["ES2017"],
+    "strict": false,
+    "module": "ES2015",
+    "moduleResolution": "node",
+    "jsx": "react",
+    "jsxFactory": "figma.widget.h",
+    "jsxFragmentFactory": "figma.widget.Fragment",
+    "noEmit": true,
+    "typeRoots": ["./node_modules/@figma/widget-typings"]
+  },
+  "include": ["widget-src/**/*.tsx", "widget-src/**/*.ts"]
+}
