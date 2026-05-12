@@ -1,0 +1,14 @@
+{
+  "name": "notes-rtl-widget",
+  "version": "1.0.0",
+  "description": "Figma Notes Widget with RTL/Arabic support",
+  "scripts": {
+    "build": "esbuild widget-src/code.tsx --bundle --outfile=widget-src/code.js --target=es2017 --format=iife --jsx=transform --jsx-factory=figma.widget.h --jsx-fragment=figma.widget.Fragment",
+    "watch": "esbuild widget-src/code.tsx --bundle --outfile=widget-src/code.js --target=es2017 --format=iife --jsx=transform --jsx-factory=figma.widget.h --jsx-fragment=figma.widget.Fragment --watch"
+  },
+  "devDependencies": {
+    "@figma/widget-typings": "^1.5.0",
+    "esbuild": "^0.28.0",
+    "typescript": "^5.4.0"
+  }
+}
